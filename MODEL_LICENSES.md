@@ -61,6 +61,17 @@ and this derivative is redistributed under the same terms. The fine-tuning
 data is not redistributed. The full licence text and attribution ship beside
 the weights as `BEATTHIS-NOTICE.txt` on the `weights-v2` release.
 
+### `beatgrid-v2.bin`
+
+| | |
+| --- | --- |
+| **Licence** | MIT |
+| **sha256** | `bf98d422d6e4b5c8942fdecfb9336d8c9cf1be4f4a30acdeca0f792d9201c8f1` |
+| **Size** | 87,996,200 bytes |
+
+Redistributed under the MIT licence. The licence text and attribution ship
+beside it as `BEATGRID-V2-NOTICE.txt` on the `weights-v3` release.
+
 ## Analysis models
 
 The `.onnx` analysis models on the `v1` release are third-party artifacts

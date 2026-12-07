@@ -269,6 +269,32 @@
         "chunkFrames": 1500,
         "chunkBorderFrames": 6
       }
+    },
+    {
+      "slug": "beatgrid-v2",
+      "name": "Beat Grid v2",
+      "description": "Faster beat grids.",
+      "version": "2.0.0",
+      "category": "beatgrid",
+      "modelKind": "beatgrid",
+      "requiresAppleSilicon": true,
+      "minMacOs": "14.0",
+      "minMemoryGB": 8,
+      "artifacts": {
+        "darwin-arm64": {
+          "format": "bin",
+          "downloadUrl": "https://github.com/SpinTools/ai-models/releases/download/weights-v3/beatgrid-v2.bin",
+          "fileSize": 87996200,
+          "sha256": "bf98d422d6e4b5c8942fdecfb9336d8c9cf1be4f4a30acdeca0f792d9201c8f1"
+        }
+      },
+      "outputConfig": {
+        "field": "beatgrid"
+      },
+      "defaultOutputConfig": {
+        "field": "beatgrid"
+      },
+      "preprocessingConfig": {}
     }
   ],
   "engine": {
