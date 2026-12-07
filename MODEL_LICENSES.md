@@ -5,7 +5,7 @@ and remain subject to their original licences. This file records the licence
 for each redistributed file and carries the attribution those licences
 require.
 
-Every mirrored file, except the fine-tuned beat tracker described under
+Every mirrored file, except the files described under
 "Beat tracking model", is **byte-identical to its upstream original**. The
 `sha256` below is the upstream file's own digest, and it is verified on
 every mirror run — so anyone can confirm that what is served here is exactly
